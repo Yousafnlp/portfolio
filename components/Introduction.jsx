@@ -6,7 +6,7 @@ import { socialLinks } from "../data/SocialLinks";
 import { TechIcons } from "../data/TechIcons";
 
 const DynamicHeader = dynamic(() => import("./HeaderTypeAnimation"), {
-  loading: () => <span className="text-white/80">Frontend Developer</span>,
+  loading: () => <span className="text-white/80">Full Stack Developer</span>,
   ssr: false,
 });
 
@@ -21,7 +21,7 @@ const Introduction = () => {
         />
       </div>
 
-      <span className="chip mb-5">3 Years of Experience</span>
+      <span className="chip mb-5">~3 Years of Experience</span>
 
       <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight mb-5">
         <span className="block glass-text">Hi, I&apos;m</span>
@@ -33,10 +33,14 @@ const Introduction = () => {
       </div>
 
       <p className="text-sm sm:text-base md:text-lg text-neutral-500 max-w-2xl mx-auto mb-7 leading-relaxed">
-        I&apos;m a skilled Frontend Developer specializing in building
-        responsive and dynamic web interfaces. From crafting pixel-perfect
-        layouts to creating smooth, interactive user experiences, I bring
-        designs to life with clean, performant code that drives results.
+        Full stack developer, strongest on the frontend. I build enterprise AI
+        products with React 19, Next.js and TypeScript, from AI chat
+        experiences to data-heavy security dashboards, and ship full stack
+        side projects with Node.js, Express and MongoDB.
+      </p>
+
+      <p className="text-xs sm:text-sm text-neutral-600 mb-7">
+        Lahore, Pakistan · Open to remote
       </p>
 
       <div className="flex items-center justify-center gap-6 flex-wrap mb-7">

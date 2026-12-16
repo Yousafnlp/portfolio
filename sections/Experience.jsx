@@ -18,6 +18,7 @@ const Experience = () => {
                 title={item.title}
                 years={item.years}
                 description={item.description}
+                highlights={item.highlights}
                 institute={item.institute}
               />
             ))}

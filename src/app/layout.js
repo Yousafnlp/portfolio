@@ -6,7 +6,8 @@ const inter = Inter({ subsets: ["latin"] });
 
 export const metadata = {
   title: "Yousaf Ijaz Munawar",
-  description: "Frontend Developer - Portfolio",
+  description:
+    "Full Stack Developer (React, Next.js, Node.js) building enterprise AI products - Portfolio",
 };
 
 export default function RootLayout({ children }) {

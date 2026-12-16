@@ -1,4 +1,11 @@
-const ExperienceItem = ({ index, title, years, description, institute }) => {
+const ExperienceItem = ({
+  index,
+  title,
+  years,
+  description,
+  highlights,
+  institute,
+}) => {
   const isLeft = index % 2 === 0;
   return (
     <div className="relative flex items-start">
@@ -26,6 +33,13 @@ const ExperienceItem = ({ index, title, years, description, institute }) => {
           <p className="text-neutral-500 text-sm leading-relaxed font-medium">
             {description}
           </p>
+          {highlights?.length > 0 && (
+            <ul className="mt-4 space-y-2 list-disc pl-5 text-neutral-500 text-sm leading-relaxed font-medium marker:text-neutral-600">
+              {highlights.map((point) => (
+                <li key={point}>{point}</li>
+              ))}
+            </ul>
+          )}
         </div>
       </div>
     </div>

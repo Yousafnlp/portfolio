@@ -5,13 +5,13 @@ const HeaderTypeAnimation = () => {
   return (
     <TypeAnimation
       sequence={[
-        "React Developer",
+        "Full Stack Developer",
         1000,
-        "Web Developer",
+        "React & Next.js Developer",
         1000,
-        "Next Js Developer",
+        "Frontend for AI Products",
         1000,
-        "Frontend Developer",
+        "Node.js Developer",
       ]}
       wrapper="span"
       speed={50}
