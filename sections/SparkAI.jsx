@@ -1,4 +1,5 @@
 import React from "react";
+import SectionHeading from "../components/commen/SectionHeading";
 
 const screenshots = [
   { image: "/assets/sparkai-chat.png", title: "AI Assistant Chat" },
@@ -11,7 +12,7 @@ const SparkAI = () => {
   return (
     <section id="sparkai" className="py-16 sm:py-24">
       <div className="max-w-5xl mx-auto w-full">
-        <h2 className="section-title">SparkAI</h2>
+        <SectionHeading eyebrow="Current role" title="Inside" accent="SparkAI" />
 
         <div
           className="glass-card p-5 sm:p-8 flex flex-col gap-8"
@@ -20,7 +21,7 @@ const SparkAI = () => {
         >
           <div className="flex flex-col items-center gap-3 text-center">
             <span className="chip">Product-Based Company</span>
-            <p className="text-sm sm:text-base text-neutral-500 max-w-xl">
+            <p className="text-sm sm:text-base text-neutral-400 max-w-xl">
               My work at SparkAI is proprietary, so it isn&apos;t listed
               publicly. It can be shared on demand.
             </p>
@@ -33,7 +34,7 @@ const SparkAI = () => {
                 <img
                   src={shot.image}
                   alt={shot.title}
-                  className="w-full h-auto object-cover rounded-lg border border-white/10"
+                  className="w-full h-auto object-cover rounded-xl border border-white/10 transition-transform duration-500 hover:scale-[1.02]"
                 />
                 <p className="text-xs text-neutral-500 text-center">
                   {shot.title}

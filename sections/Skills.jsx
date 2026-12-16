@@ -1,4 +1,5 @@
 import React from "react";
+import SectionHeading from "../components/commen/SectionHeading";
 
 const skillGroups = [
   {
@@ -104,17 +105,22 @@ const Skills = () => {
   return (
     <section id="skills" className="py-16 sm:py-24">
       <div className="max-w-4xl mx-auto w-full">
-        <h2 className="section-title">Skills</h2>
+        <SectionHeading
+          eyebrow="Toolkit"
+          title="Skills &"
+          accent="tools"
+          subtitle="The stack I use to ship enterprise AI products and full stack side projects."
+        />
 
         <div className="grid md:grid-cols-2 gap-4 sm:gap-6">
           {skillGroups.map((group) => (
             <div
               key={group.title}
-              className="glass-card p-4 sm:p-5"
+              className="glass-card card-hover p-5 sm:p-6"
               data-aos="fade-up"
               data-aos-duration="800"
             >
-              <h4 className="text-lg font-bold mb-4 text-center glass-text">
+              <h4 className="text-[11px] uppercase tracking-[0.24em] font-medium mb-4 text-center text-accent/80">
                 {group.title}
               </h4>
               <div className="flex flex-wrap gap-2 justify-center">

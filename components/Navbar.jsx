@@ -25,22 +25,21 @@ const Navbar = () => {
 
   return (
     <nav className="fixed top-0 left-0 right-0 z-50 flex justify-center pt-6 px-4 animate-slide-in">
-      <div className="w-full sm:w-auto border border-white/10 rounded-full px-3 sm:px-8 md:px-10 py-2.5 md:py-3.5 bg-black/20 backdrop-blur-md shadow-[0_1px_4px_rgba(0,0,0,0.2)]">
-        <div className="flex items-center justify-evenly sm:justify-center gap-2 sm:gap-5 md:gap-7 overflow-x-auto">
+      <div className="w-full sm:w-auto border border-white/10 rounded-full p-1.5 bg-[#0b0b0e]/70 backdrop-blur-xl shadow-[0_10px_40px_-12px_rgba(0,0,0,0.9),inset_0_1px_0_rgba(255,255,255,0.06)]">
+        <div className="flex items-center justify-between sm:justify-center gap-0.5 sm:gap-1 overflow-x-auto">
           {menuItems.map((item) => {
             const isActive = active === item.href;
             return (
               <a
                 key={item.href}
                 href={item.href}
-                className={`relative pb-1 text-[11px] sm:text-xs md:text-sm tracking-wide whitespace-nowrap transition-colors duration-300 ${
+                className={`relative px-2.5 sm:px-4 py-1.5 sm:py-2 rounded-full text-[11px] sm:text-xs md:text-[13px] font-medium whitespace-nowrap transition-all duration-300 ${
                   isActive
-                    ? "glass-text font-bold"
-                    : "text-neutral-500 hover:text-neutral-300 font-semibold"
+                    ? "bg-white/[0.08] text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.08)]"
+                    : "text-neutral-500 hover:text-neutral-200"
                 }`}
               >
                 {item.label}
-                {isActive && <span className="underline-glow" />}
               </a>
             );
           })}

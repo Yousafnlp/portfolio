@@ -67,7 +67,6 @@ export const educationData = [
       description:
         "Full stack SaaS for aesthetics clinics: lead to CRM to appointment to client record to invoice, plus staff, payroll, expenses and multiple branches. Three roles with role-based menus and API access, and a JWT-secured REST API.",
       github: "https://github.com/Yousafnlp/d-aesthetics-clinic-manager",
-      live: "https://d-aesthetics-management.netlify.app/dashboard",
     },
     {
       title: "WhatsApp AI Sales and Booking Bot",

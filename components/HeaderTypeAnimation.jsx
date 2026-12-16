@@ -6,16 +6,17 @@ const HeaderTypeAnimation = () => {
     <TypeAnimation
       sequence={[
         "Full Stack Developer",
-        1000,
+        1200,
         "React & Next.js Developer",
-        1000,
+        1200,
         "Frontend for AI Products",
-        1000,
+        1200,
         "Node.js Developer",
+        1200,
       ]}
       wrapper="span"
       speed={50}
-      className="text-white/80 font-medium tracking-wide"
+      className="text-neutral-200 tracking-tight"
       repeat={Infinity}
     />
   );
