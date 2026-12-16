@@ -58,10 +58,14 @@ const Introduction = () => {
         ))}
       </div>
 
-      <button className="px-6 py-3 mb-10 border border-white/10 rounded-full text-sm font-medium inline-flex items-center gap-2 text-white/80 hover:bg-white/5 hover:border-white/20 transition-all duration-300">
+      <a
+        href="/Muhammad_Yousaf_Ijaz_CV.pdf"
+        download
+        className="px-6 py-3 mb-10 border border-white/10 rounded-full text-sm font-medium inline-flex items-center gap-2 text-white/80 hover:bg-white/5 hover:border-white/20 transition-all duration-300"
+      >
         Download CV
         <FiDownload />
-      </button>
+      </a>
 
       <div className="flex items-center justify-center gap-5 sm:gap-7 flex-wrap mb-10">
         {TechIcons.map((icon) => {
