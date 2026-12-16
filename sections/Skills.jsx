@@ -69,6 +69,10 @@ const skillGroups = [
   {
     title: "AI & Integrations",
     skills: [
+      "Generative AI",
+      "LLM Integration",
+      "AI Agents",
+      "Prompt Engineering",
       "Google Gemini API",
       "ElevenLabs Agents",
       "LLM Chat Interfaces",

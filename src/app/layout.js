@@ -13,7 +13,7 @@ const serif = Instrument_Serif({
 export const metadata = {
   title: "Yousaf Ijaz Munawar",
   description:
-    "Full Stack Developer (React, Next.js, Node.js) building enterprise AI products - Portfolio",
+    "Full Stack Developer, AI Products (React, Next.js, Node.js) - LLM chat apps, AI voice agents and enterprise dashboards",
 };
 
 export default function RootLayout({ children }) {

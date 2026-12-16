@@ -5,11 +5,11 @@ const HeaderTypeAnimation = () => {
   return (
     <TypeAnimation
       sequence={[
-        "Full Stack Developer",
+        "Full Stack Developer · AI Products",
         1200,
         "React & Next.js Developer",
         1200,
-        "Frontend for AI Products",
+        "LLM Chat Apps & AI Voice Agents",
         1200,
         "Node.js Developer",
         1200,

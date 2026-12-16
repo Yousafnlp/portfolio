@@ -6,7 +6,7 @@ import { socialLinks } from "../data/SocialLinks";
 import { TechIcons } from "../data/TechIcons";
 
 const DynamicHeader = dynamic(() => import("./HeaderTypeAnimation"), {
-  loading: () => <span className="text-white/80">Full Stack Developer</span>,
+  loading: () => <span className="text-white/80">Full Stack Developer · AI Products</span>,
   ssr: false,
 });
 
@@ -46,10 +46,10 @@ const Introduction = () => {
       </div>
 
       <p className="text-base sm:text-lg text-neutral-400 max-w-2xl mx-auto mb-10 leading-relaxed">
-        Full stack developer, strongest on the frontend. I build enterprise AI
-        products with React 19, Next.js and TypeScript, from AI chat
-        experiences to data-heavy security dashboards, and ship full stack
-        side projects with Node.js, Express and MongoDB.
+        Full stack developer building AI products. At work I ship enterprise
+        AI apps with React 19, Next.js and TypeScript, from AI chat
+        experiences to security dashboards. On the side I build LLM-powered
+        WhatsApp bots and AI voice agents with Node.js.
       </p>
 
       <div className="flex items-center justify-center gap-3 sm:gap-4 flex-wrap mb-8">
