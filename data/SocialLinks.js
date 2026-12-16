@@ -1,15 +1,10 @@
-import { FaGithub, FaGitlab, FaLinkedin } from "react-icons/fa";
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 
 export const socialLinks = [
   {
     icon: <FaGithub />,
     link: "https://github.com/Yousafnlp",
     text: "Github",
-  },
-  {
-    icon: <FaGitlab />,
-    link: "https://gitlab.com/yousaf.ijaz",
-    text: "Gitlab",
   },
   {
     icon: <FaLinkedin />,
