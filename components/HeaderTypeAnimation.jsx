@@ -9,7 +9,7 @@ const HeaderTypeAnimation = () => {
         1200,
         "React & Next.js Developer",
         1200,
-        "LLM Chat Apps & AI Voice Agents",
+        "Generative AI Engineering",
         1200,
         "Node.js Developer",
         1200,
